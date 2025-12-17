@@ -1,0 +1,20 @@
+{
+    "name": "jewelmm10/iconstar-core",
+    "description": "Core functionality plugin for the IconStar WordPress theme. Includes Elementor widgets, custom post types, and theme-related features.",
+    "type": "wordress-plugin",
+    "license": "GPL-2.0-only",
+    "autoload": {
+        "psr-4": {
+            "IconstarCore\\": "includes/"
+        },
+        "files":[]
+    },
+    "authors": [
+        {
+            "name": "Md Jewel Miah",
+            "email": "jewelmm9@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
